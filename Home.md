@@ -9,9 +9,6 @@ DNS-palvelimen tehtävänä on kertoa, mistä IP-osoitteesta palvelin löytyy. E
 
 Kun rakennetaan Windows-toimialue (domain), ensin asennetaan hakemistopalvelin (Active Directory), jonka asennuksen yhteydessä luodaan toimialueen DNS-palvelin. Kaikissa toimialueeseen liitettävissä koneissa ensisijaisena DNS-palvelimena pitää olla tämän palvelimen IP-osoite. Esimerkin tapauksessa `192.168.196.10`. Jotta AD:n DNS-palvelin löytäisi luokan DNS-palvelimet, sen asetuksiin on määriteltävä **forwarder**-palvelimiksi luokan DNS-palvelimet `10.66.0.2` ja `10.66.0.3`. Forwarder-palvelimeksi voi tarvittaessa myös määritellä VMWaren DNS-palvelimen `192.168.196.2`, koska siitä on forward-määritys luokan palvelimiin.
 
-## Reititin
-Reitittimen tehtävä on mahdollistaa verkkojen välinen tietoliikenne. VMWare Gateway `192.168.196.2` yhdistää virtuaalisen verkon `192.168.196.0/24` luokan verkkoon. Luokan verkossa oleva reititin taas muodostaa yhteyden Internet-operaattorin verkkoon ja operaattorin muut reitittimet lopulta internettiin.
-
 ## DHCP-palvelin
 VMWaren NAT.verkossa on DHCP (Dynamic Host Configuration Protocol). Sen tehtävänä on antaa koneille niiden tarvitsemat IP-asetukset:
 
@@ -26,6 +23,9 @@ Valitettavasti VMWaren DHCP ei osaa antaa AD-palvelimeen integroidun DNS-palveli
 * Verkkobittien määrä: 24
 * Reitittimen osoite: `192.168.196.2` (VMWaren Gateway)
 * Ensisijainen DNS-palvelin: `192.168.196.10` (AD-koneen IP-osoite)
+
+## Reititin
+Reitittimen tehtävä on mahdollistaa verkkojen välinen tietoliikenne. VMWare Gateway `192.168.196.2` yhdistää virtuaalisen verkon `192.168.196.0/24` luokan verkkoon. Luokan verkossa oleva reititin taas muodostaa yhteyden Internet-operaattorin verkkoon ja operaattorin muut reitittimet lopulta internettiin.
 
 ## NAT-prosessi
 Reitittimeen on integroitu NAT-palvelu (Nework Adress Translation) joka muuttaa VMWare verkon käyttämät IP-osoitteet oikean koneen käyttämäksi IP-osoitteeksi.

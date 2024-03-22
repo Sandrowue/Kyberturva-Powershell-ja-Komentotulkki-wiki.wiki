@@ -11,8 +11,8 @@ Modern security is also protecting assets. That's why we have 2 more goals:
 4. Access Control (pääsyvalvonta) - who can use computers and networks or other assets.
 5. Non-repudiation (kiistämättömyys) - we know who is reading, modifying or creating data. This contains reliable accounting and authorization.
 
-Cyber Security is part of Data Security. Technical solutions to maintain Data Security is by definition the Cyber part of it.
+Cyber Security (kyberturvallisuus) is part of Data Security (tietoturvallisuus). Technical solutions to maintain Data Security is by definition the Cyber part of it.
 
 # Windows Networks as Cyber Security tools
 AD user, computer and group accounts are for maintaining confidentiality. 
-Auditing is for non-repudiation. 
+Auditing is for non-repudiation by using log files. 

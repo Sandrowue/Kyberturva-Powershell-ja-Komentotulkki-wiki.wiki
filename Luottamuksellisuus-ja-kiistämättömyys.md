@@ -16,4 +16,4 @@ Suurissa organisaatioissa ei ole tarkoituksen mukaista määritellä käyttöoik
 
 Lisäksi voidaan määritellä vielä tarkempia oikeuksia, kuten tiedostolistaus-oikeus, attribuuttien ja laajennettujen attribuuttien katseluoikeus.
 
-Oikeus voidaan myöntää tai kieltää. Oikeuksien kieltäminen menee aina myönämisen edelle. Esim. jos Domain Admin -ryhmällä on kaikki oikeutdet johonkin kansioon ja samalla Domain Users -ryhmällä on kielletty lukuoikeus, se poistuu myös Domain Admins -ryhmän jäseniltä, koska he kuuluvat aina myös Domain Users -ryhmään.
+Oikeus voidaan myöntää tai kieltää. Oikeuksien kieltäminen menee aina myönämisen edelle. Esim. jos Domain Admin -ryhmällä on kaikki oikeutdet johonkin kansioon ja samalla Domain Users -ryhmällä on kielletty lukuoikeus, se poistuu myös Domain Admins -ryhmän jäseniltä, koska he kuuluvat aina myös Domain Users -ryhmään. Kieltämisen sijaan ei anneta Domain Users -ryhmälle mitään oikeuksia suojattajaan kansioon. Silloin tavalliset käyttäjät eivät pääse kansioon, muttä pääkäyttäjät pääsevät.

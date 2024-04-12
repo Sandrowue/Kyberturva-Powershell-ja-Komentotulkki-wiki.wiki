@@ -10,4 +10,8 @@ Suurissa organisaatioissa ei ole tarkoituksen mukaista määritellä käyttöoik
 
 * execute (X) ohjelman suoritusoikeus
 * read (R) tiedoston lukuoikeus
-* tallennusoikeus (W)
+* write (W) tallennusoikeus
+* modify (M) muokkausoikeus
+* delete (D) tiedoston poito-oikeus
+
+Lisäksi voidaan määritellä vielä tarkempia oikeuksia, kuten tiedostolistaus-oikeus, attribuuttien ja laajennettujen attribuuttien tallennusoikeus.

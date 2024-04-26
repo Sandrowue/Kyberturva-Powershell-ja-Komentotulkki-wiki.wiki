@@ -98,6 +98,11 @@ IPv4 Route Table
 Active Routes:
 Network Destination        Netmask          Gateway       Interface  Metric
           0.0.0.0          0.0.0.0    192.168.231.1  192.168.231.110     25
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+        127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
+  127.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+    192.168.100.0    255.255.255.0         On-link     192.168.100.1    291
+    192.168.100.1  255.255.255.255         On-link     192.168.100.1    291
 ```
 Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaamattomien verkkojen liikenne ohjataan reitittimen `192.168.231.1` kautta ja että verkkokortilla `192.168.231.110` on siihen suhteellisen nopea yhteys (Metric 25). 
 

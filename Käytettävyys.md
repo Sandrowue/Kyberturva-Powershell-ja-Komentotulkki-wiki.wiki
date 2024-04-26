@@ -108,3 +108,4 @@ Reititystaulun ensimmäinen rivi kertoo, että kaikkien listaamattomien verkkoje
 
 > :warning: Tämä ns. kustannus (Metric) vaihtelee eri käyttöjärjestelmissä. Nykyisissä Windows:n reititystaulussa suuremmat numerot tarkoittavat parempaa nopeutta. Monissa muissa järjestelmissä pieni numero merkitsee nopeampaa yhteyttä ja 255 tarkoittaa saavuttamatonta verkkoa eli katkennutta yhteyttä. Uusimmissa Windows-versioissa kustannukset kuvaavat verkon nopeutta.
 
+Seuraavaksi selvitetään, onko palomuurissa sääntö joka estää yhteyden muodostamisen.

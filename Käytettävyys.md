@@ -11,4 +11,5 @@ Verkkoyhteyksien toimivuutta voidaan testata käyttöjåärjestelmän peruskomme
 
 ## Yhteyden muodostuminen
 Yhteyden muodostuminen edellyttää nienselvityksen ja reitityksen oikeaa toimintaa. Testaamiseen käytetään **PING**-komentoa (Packet Internet Gropher).
+
 Esim. komento `ping www.raseko.fi` selvittää, vastaako Rasekon web-palvelin.

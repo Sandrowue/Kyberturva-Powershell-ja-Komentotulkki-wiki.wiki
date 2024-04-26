@@ -55,3 +55,27 @@ Aliases:  www.raseko.fi
 ```
   
 Vastaus saatiin oman nimipalvelimen välimuistista (non-authoritative answer). Vastauksesta selviää, että palvelimen todellinen nimi on `fi-rantala.seravo.com` ja että sillä on 2 kpl IPv6-osoitteita ja 2 kpl IPv4-osoitteita.
+
+## Reititysongelmien selvittäminen
+Jos nimiselvityksessä ei ole ongelmia, lähdetään selvittämään, miksi yhteyttä ei voi muodostaa. Yleensä aloitetaan selvittämällä, kuinka pitkälle reititys toimii: onko vika omassa verkossa voi operaattorin verkossa tai kenties syvemmällä internetissä. Selvitys tehdään `tracert`-kommennolla:
+
+```
+C:\Users\WuthrichSandro>tracert www.raseko.fi
+
+Tracing route to fi-rantala.seravo.com [135.181.140.230]
+over a maximum of 30 hops:
+
+  1    <1 ms    <1 ms    <1 ms  192.168.231.1
+  2    <1 ms    <1 ms    <1 ms  192.168.66.1
+  3     1 ms     1 ms     1 ms  62-183-143-129.co.dnainternet.fi [62.183.143.129]
+  4     1 ms     1 ms     1 ms  rai1-sr21.net.dnaip.fi [62.78.100.209]
+  5     4 ms     4 ms     9 ms  dna.ficix1.ficix.fi [193.110.226.20]
+  6     5 ms     5 ms     5 ms  hetzner.ficix1.ficix.fi [193.110.226.44]
+  7     5 ms     4 ms     4 ms  core31.hel1.hetzner.com [213.239.224.38]
+  8     5 ms     5 ms     4 ms  hel1-dc3-ex9k1.hetzner.com [213.239.224.126]
+  9     *        *        *     Request timed out.
+ 10     *        *        *     Request timed out.
+ 11     *        *        *     Request timed out.
+```
+
+Taulukosta nähdään, että liikenne menee omalta reitittimeltä eli oletusyhdyskäytävältä (`192.168.231.1`) toiselle intranet-osoitteella varustetulle reitittimelle `192.168.66.1` ja sieltä operaattorin (DNA) reitittimelle. Reitittimet, joiden nimessä on `ficix.fi` ovat eri operaattoreiden verkkoja yhdistäviä reitittimiä. FICIX on lyhenne sanoista Finish Comercial Internet eXchange**

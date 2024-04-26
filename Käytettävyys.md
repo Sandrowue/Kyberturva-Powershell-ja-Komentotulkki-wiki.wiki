@@ -25,7 +25,8 @@ Reply from 10.66.0.21: bytes=32 time<1ms TTL=127
 Ping statistics for 10.66.0.21:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 0ms, Maximum = 0ms, Average = 0ms```
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+```
 
 DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen `10.66.0.21`. Myös yhteys on kunnossa koska kaikkiin neljän lähetetyyä testipakettia tulivat takaisin lähettäjälle.
 
